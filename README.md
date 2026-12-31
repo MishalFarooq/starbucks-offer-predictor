@@ -88,6 +88,5 @@ streamlit run App.py
 
 ---
 
-*Educational project only. Not affiliated with Starbucks.*
 
 **Made by Mishal Farooq**
